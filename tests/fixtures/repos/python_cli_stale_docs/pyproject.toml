@@ -1,0 +1,7 @@
+[project]
+name = "stalecli"
+version = "0.1.0"
+
+[project.scripts]
+stalecli = "stalecli.cli:main"
+

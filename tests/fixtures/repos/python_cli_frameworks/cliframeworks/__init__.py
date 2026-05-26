@@ -1,0 +1,1 @@
+"""CLI framework fixture package."""

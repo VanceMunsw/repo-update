@@ -1,0 +1,6 @@
+[project]
+name = "cliframeworks"
+version = "0.1.0"
+
+[project.scripts]
+cliframeworks = "cliframeworks.click_app:deploy"
